@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friendship Forever</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0d1b2a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      width: 100%;
+      padding: 15px 50px;
+      background: url('sad-cat.jpg');
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #00cfff;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00cfff;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 100px 20px;
+      text-align: center;
+      background: linear-gradient(rgba(13, 27, 42, 0.7), rgba(13, 27, 42, 0.7)), url("sad-cat.jpg");
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #00cfff;
+      text-shadow: 0px 0px 20px rgba(0,207,255,0.7);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      opacity: 0.9;
+    }
+
+    /* Rules Section */
+    .rules {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .rules h2 {
+      font-size: 2.5rem;
+      color: #00cfff;
+      margin-bottom: 30px;
+    }
+
+    .rule-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1b263b;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 1px solid #00cfff33;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,207,255,0.4);
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #00cfff;
+    }
+
+    /* Gallery */
+    .gallery {
+      padding: 70px 20px;
+      background: #0d1b2a;
+      text-align: center;
+    }
+
+    .gallery h2 {
+      font-size: 2.5rem;
+      color: #00cfff;
+      margin-bottom: 30px;
+    }
+
+    .images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .images img {
+      width: 100%;
+      border-radius: 15px;
+      transition: 0.3s;
+      border: 2px solid #00cfff33;
+    }
+
+    .images img:hover {
+      transform: scale(1.07);
+      box-shadow: 0px 0px 20px rgba(0,207,255,0.6);
+    }
+
+    /* Footer */
+    footer {
+      background: #1b263b;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      border-top: 1px solid #00cfff33;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @media(max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+      }
+      nav ul li {
+        margin: 10px 0;
+      }
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>True Friends</h1>
+    <nav>
+      <ul>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Friendship That Lasts Forever 💙</h2>
+    <p>True friends are like stars — A true friend is someone who stands by you in every situation.</p>
+  </section>
+
+  <!-- Friendship Rules -->
+  <section class="rules" id="rules">
+    <h2>Rules of Friendship</h2>
+    <div class="rule-cards">
+      <div class="card"><h3>💙 Always Remember</h3><p>Everyday I will always Remember you. </p></div>
+      <div class="card"><h3>💙 Respect</h3><p>Your feelings and dreams are very precious to me and I will always value them.</p></div>
+      <div class="card"><h3>💙 Be Honest</h3><p>I just Want to be honest. I will always tell you the truth clearly.</p></div>
+      <div class="card"><h3>💙 Be a Good Friend</h3><p>I always try to be a good friend by caring respecting, and being honest.</p></div>
+      <div class="card"><h3>💙 Support Always</h3><p>I will always support to you. No matter what i stand with you. Friends today, tomorrow, always.</p></div>
+      <div class="card"><h3>💙 Some Mistakes</h3><p>If i hurt you then I will always saying sorry.</p></div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery" id="gallery">
+    <h2>Friendship Memories</h2>
+    <div class="images">
+      <img src="graduate.png" alt="Friends Graduation">
+      <img src="memory-pic.jpeg" alt="Friends">
+      <img src="college.jpeg" alt="Friends">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>🌟 Designed with Anshu Kumar Raj | © 2025 🌟</p>
+  </footer>
+
+</body>
+</html>
